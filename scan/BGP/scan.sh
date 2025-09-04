@@ -1,0 +1,1 @@
+sudo zmap -p 179 -o results.csv -w wordlist.txt -B 10M -M tcp_synscan --source-port=53 --max-targets=1000000 --output-fields=* --probe-args-file=probe_args.txt
